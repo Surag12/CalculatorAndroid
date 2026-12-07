@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalculatorAndroid.MainPage"
+             Title="Calculator"
+             BackgroundColor="#F2F2F2">
+    <ScrollView>
+        <VerticalStackLayout Padding="24,55" Spacing="26"
+                             VerticalOptions="Center">
+            <Grid ColumnDefinitions="120,*" ColumnSpacing="12">
+                <Label Text="Number 1" TextColor="#202020"
+                       FontSize="18" VerticalOptions="Center"/>
+                <Entry x:Name="Number1Entry" Grid.Column="1"
+                       Keyboard="Numeric" BackgroundColor="White"
+                       TextColor="#202020" Placeholder="Enter first number"
+                       HeightRequest="52"/>
+            </Grid>
+            <Grid ColumnDefinitions="120,*" ColumnSpacing="12">
+                <Label Text="Number 2" TextColor="#202020"
+                       FontSize="18" VerticalOptions="Center"/>
+                <Entry x:Name="Number2Entry" Grid.Column="1"
+                       Keyboard="Numeric" BackgroundColor="White"
+                       TextColor="#202020" Placeholder="Enter second number"
+                       HeightRequest="52"/>
+            </Grid>
+            <Grid ColumnDefinitions="*,*,*,*" ColumnSpacing="10"
+                  Margin="0,22,0,8">
+                <Button Text="+" Grid.Column="0" FontSize="23"
+                        BackgroundColor="White" TextColor="#202020"
+                        BorderColor="#8A8A8A" BorderWidth="1"
+                        Clicked="OnAddClicked"/>
+                <Button Text="−" Grid.Column="1" FontSize="23"
+                        BackgroundColor="White" TextColor="#202020"
+                        BorderColor="#8A8A8A" BorderWidth="1"
+                        Clicked="OnSubtractClicked"/>
+                <Button Text="×" Grid.Column="2" FontSize="23"
+                        BackgroundColor="White" TextColor="#202020"
+                        BorderColor="#8A8A8A" BorderWidth="1"
+                        Clicked="OnMultiplyClicked"/>
+                <Button Text="÷" Grid.Column="3" FontSize="23"
+                        BackgroundColor="White" TextColor="#202020"
+                        BorderColor="#8A8A8A" BorderWidth="1"
+                        Clicked="OnDivideClicked"/>
+            </Grid>
+            <Grid ColumnDefinitions="120,*" ColumnSpacing="12"
+                  Margin="0,12,0,0">
+                <Label Text="Answer" TextColor="#202020"
+                       FontSize="18" VerticalOptions="Center"/>
+                <Entry x:Name="AnswerEntry" Grid.Column="1"
+                       IsReadOnly="True" BackgroundColor="White"
+                       TextColor="#202020" Placeholder="Result"
+                       HeightRequest="52"/>
+            </Grid>
+            <Button Text="CLEAR" Clicked="OnClearClicked"
+                    BackgroundColor="#DADADA" TextColor="#202020"
+                    Margin="0,12,0,0"/>
+            <Label x:Name="MessageLabel" Text=""
+                   TextColor="#B00020" FontSize="14"
+                   HorizontalTextAlignment="Center"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
