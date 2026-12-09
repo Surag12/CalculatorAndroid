@@ -26,3 +26,4 @@ NOTES:
 - The C# Shell app cannot build this project.
 - GitHub Actions builds it on a hosted Windows machine, so your own PC is not needed.
 - Do not upload passwords, tokens, or signing keys to the repository.
+update 
