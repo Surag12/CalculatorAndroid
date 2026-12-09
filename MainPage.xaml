@@ -3,153 +3,24 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     x:Class="CalculatorAndroid.MainPage"
-    Title="Form1"
-    BackgroundColor="#F0F0F0">
+    BackgroundColor="White">
 
-    <ScrollView>
-        <VerticalStackLayout
-            Padding="20"
-            Spacing="18">
+    <VerticalStackLayout
+        VerticalOptions="Center"
+        HorizontalOptions="Center"
+        Spacing="20">
 
-            <Label
-                Text="Form1"
-                FontSize="24"
-                FontAttributes="Bold"
-                TextColor="Black"
-                HorizontalOptions="Center"/>
+        <Label
+            Text="HELLO!"
+            FontSize="32"
+            TextColor="Black"
+            HorizontalOptions="Center"/>
 
-            <Grid ColumnDefinitions="110,*"
-                  ColumnSpacing="12">
-                <Label Text="Number 1"
-                       TextColor="Black"
-                       FontSize="16"
-                       VerticalOptions="Center"/>
+        <Label
+            Text="CALCULATOR IS RUNNING"
+            FontSize="20"
+            TextColor="Green"
+            HorizontalOptions="Center"/>
 
-                <Entry x:Name="Number1Entry"
-                       Grid.Column="1"
-                       Placeholder="Enter first number"
-                       Keyboard="Numeric"
-                       BackgroundColor="White"
-                       TextColor="Black"/>
-            </Grid>
-
-            <Grid ColumnDefinitions="110,*"
-                  ColumnSpacing="12">
-                <Label Text="Number 2"
-                       TextColor="Black"
-                       FontSize="16"
-                       VerticalOptions="Center"/>
-
-                <Entry x:Name="Number2Entry"
-                       Grid.Column="1"
-                       Placeholder="Enter second number"
-                       Keyboard="Numeric"
-                       BackgroundColor="White"
-                       TextColor="Black"/>
-            </Grid>
-
-            <Grid ColumnDefinitions="*,*,*,*"
-                  ColumnSpacing="8">
-
-                <Button Text="+"
-                        Grid.Column="0"
-                        Clicked="OnAddClicked"/>
-
-                <Button Text="−"
-                        Grid.Column="1"
-                        Clicked="OnSubtractClicked"/>
-
-                <Button Text="×"
-                        Grid.Column="2"
-                        Clicked="OnMultiplyClicked"/>
-
-                <Button Text="÷"
-                        Grid.Column="3"
-                        Clicked="OnDivideClicked"/>
-            </Grid>
-
-            <Grid ColumnDefinitions="110,*"
-                  ColumnSpacing="12">
-                <Label Text="Answer"
-                       TextColor="Black"
-                       FontSize="16"
-                       VerticalOptions="Center"/>
-
-                <Entry x:Name="AnswerEntry"
-                       Grid.Column="1"
-                       IsReadOnly="True"
-                       BackgroundColor="White"
-                       TextColor="Black"
-                       Placeholder="Result"/>
-            </Grid>
-
-            <Label Text="Scientific Operations"
-                   FontSize="18"
-                   FontAttributes="Bold"
-                   TextColor="Black"
-                   HorizontalOptions="Center"/>
-
-            <Grid ColumnDefinitions="*,*,*"
-                  RowDefinitions="Auto,Auto"
-                  ColumnSpacing="8"
-                  RowSpacing="8">
-
-                <Button Text="%"
-                        Grid.Row="0"
-                        Grid.Column="0"
-                        Clicked="OnPercentageClicked"/>
-
-                <Button Text="x²"
-                        Grid.Row="0"
-                        Grid.Column="1"
-                        Clicked="OnSquareClicked"/>
-
-                <Button Text="√x"
-                        Grid.Row="0"
-                        Grid.Column="2"
-                        Clicked="OnSquareRootClicked"/>
-
-                <Button Text="sin"
-                        Grid.Row="1"
-                        Grid.Column="0"
-                        Clicked="OnSinClicked"/>
-
-                <Button Text="cos"
-                        Grid.Row="1"
-                        Grid.Column="1"
-                        Clicked="OnCosClicked"/>
-
-                <Button Text="tan"
-                        Grid.Row="1"
-                        Grid.Column="2"
-                        Clicked="OnTanClicked"/>
-            </Grid>
-
-            <Label Text="Angle Mode"
-                   TextColor="Black"
-                   FontAttributes="Bold"/>
-
-            <Picker x:Name="AngleModePicker"
-                    Title="Select angle mode"
-                    SelectedIndex="0"
-                    BackgroundColor="White"
-                    TextColor="Black">
-                <Picker.Items>
-                    <x:String>DEG</x:String>
-                    <x:String>RAD</x:String>
-                </Picker.Items>
-            </Picker>
-
-            <Button Text="CLEAR"
-                    BackgroundColor="#D0D0D0"
-                    TextColor="Black"
-                    Clicked="OnClearClicked"/>
-
-            <Label x:Name="MessageLabel"
-                   Text=""
-                   TextColor="Red"
-                   HorizontalTextAlignment="Center"/>
-
-        </VerticalStackLayout>
-    </ScrollView>
+    </VerticalStackLayout>
 </ContentPage>
