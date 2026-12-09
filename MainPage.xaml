@@ -3,60 +3,145 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="CalculatorAndroid.MainPage"
              Title="Calculator"
-             BackgroundColor="#F2F2F2">
+             BackgroundColor="#101525">
+
     <ScrollView>
-        <VerticalStackLayout Padding="24,55" Spacing="26"
-                             VerticalOptions="Center">
-            <Grid ColumnDefinitions="120,*" ColumnSpacing="12">
-                <Label Text="Number 1" TextColor="#202020"
-                       FontSize="18" VerticalOptions="Center"/>
-                <Entry x:Name="Number1Entry" Grid.Column="1"
-                       Keyboard="Numeric" BackgroundColor="White"
-                       TextColor="#202020" Placeholder="Enter first number"
-                       HeightRequest="52"/>
-            </Grid>
-            <Grid ColumnDefinitions="120,*" ColumnSpacing="12">
-                <Label Text="Number 2" TextColor="#202020"
-                       FontSize="18" VerticalOptions="Center"/>
-                <Entry x:Name="Number2Entry" Grid.Column="1"
-                       Keyboard="Numeric" BackgroundColor="White"
-                       TextColor="#202020" Placeholder="Enter second number"
-                       HeightRequest="52"/>
-            </Grid>
-            <Grid ColumnDefinitions="*,*,*,*" ColumnSpacing="10"
-                  Margin="0,22,0,8">
-                <Button Text="+" Grid.Column="0" FontSize="23"
-                        BackgroundColor="White" TextColor="#202020"
-                        BorderColor="#8A8A8A" BorderWidth="1"
+        <VerticalStackLayout Padding="24,35"
+                             Spacing="22">
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="CALCULATOR"
+                       FontSize="14"
+                       CharacterSpacing="3"
+                       TextColor="#8B9BBE"
+                       FontAttributes="Bold"/>
+
+                <Label Text="Calculate anything."
+                       FontSize="27"
+                       FontAttributes="Bold"
+                       TextColor="White"/>
+            </VerticalStackLayout>
+
+            <Border BackgroundColor="#1D2740"
+                    Stroke="#34415F"
+                    StrokeThickness="1"
+                    Padding="18"
+                    StrokeShape="RoundRectangle 22">
+
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="FIRST NUMBER"
+                           TextColor="#9BAAC8"
+                           FontSize="12"
+                           CharacterSpacing="2"/>
+
+                    <Entry x:Name="Number1Entry"
+                           Placeholder="Enter first number"
+                           Keyboard="Numeric"
+                           TextColor="White"
+                           PlaceholderColor="#8491AA"
+                           BackgroundColor="#293550"
+                           HeightRequest="55"/>
+
+                    <Label Text="SECOND NUMBER"
+                           TextColor="#9BAAC8"
+                           FontSize="12"
+                           CharacterSpacing="2"/>
+
+                    <Entry x:Name="Number2Entry"
+                           Placeholder="Enter second number"
+                           Keyboard="Numeric"
+                           TextColor="White"
+                           PlaceholderColor="#8491AA"
+                           BackgroundColor="#293550"
+                           HeightRequest="55"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Text="OPERATIONS"
+                   TextColor="#9BAAC8"
+                   FontSize="12"
+                   CharacterSpacing="2"/>
+
+            <Grid ColumnDefinitions="*,*,*,*"
+                  ColumnSpacing="10">
+
+                <Button Text="+"
+                        Grid.Column="0"
+                        FontSize="25"
+                        BackgroundColor="#FF963B"
+                        TextColor="White"
+                        CornerRadius="16"
                         Clicked="OnAddClicked"/>
-                <Button Text="−" Grid.Column="1" FontSize="23"
-                        BackgroundColor="White" TextColor="#202020"
-                        BorderColor="#8A8A8A" BorderWidth="1"
+
+                <Button Text="−"
+                        Grid.Column="1"
+                        FontSize="25"
+                        BackgroundColor="#FF963B"
+                        TextColor="White"
+                        CornerRadius="16"
                         Clicked="OnSubtractClicked"/>
-                <Button Text="×" Grid.Column="2" FontSize="23"
-                        BackgroundColor="White" TextColor="#202020"
-                        BorderColor="#8A8A8A" BorderWidth="1"
+
+                <Button Text="×"
+                        Grid.Column="2"
+                        FontSize="25"
+                        BackgroundColor="#FF963B"
+                        TextColor="White"
+                        CornerRadius="16"
                         Clicked="OnMultiplyClicked"/>
-                <Button Text="÷" Grid.Column="3" FontSize="23"
-                        BackgroundColor="White" TextColor="#202020"
-                        BorderColor="#8A8A8A" BorderWidth="1"
+
+                <Button Text="÷"
+                        Grid.Column="3"
+                        FontSize="25"
+                        BackgroundColor="#FF963B"
+                        TextColor="White"
+                        CornerRadius="16"
                         Clicked="OnDivideClicked"/>
             </Grid>
-            <Grid ColumnDefinitions="120,*" ColumnSpacing="12"
-                  Margin="0,12,0,0">
-                <Label Text="Answer" TextColor="#202020"
-                       FontSize="18" VerticalOptions="Center"/>
-                <Entry x:Name="AnswerEntry" Grid.Column="1"
-                       IsReadOnly="True" BackgroundColor="White"
-                       TextColor="#202020" Placeholder="Result"
-                       HeightRequest="52"/>
-            </Grid>
-            <Button Text="CLEAR" Clicked="OnClearClicked"
-                    BackgroundColor="#DADADA" TextColor="#202020"
-                    Margin="0,12,0,0"/>
-            <Label x:Name="MessageLabel" Text=""
-                   TextColor="#B00020" FontSize="14"
+
+            <Border BackgroundColor="#1D2740"
+                    Stroke="#34415F"
+                    StrokeThickness="1"
+                    Padding="20"
+                    StrokeShape="RoundRectangle 22">
+
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="YOUR ANSWER"
+                           TextColor="#9BAAC8"
+                           FontSize="12"
+                           CharacterSpacing="2"/>
+
+                    <Entry x:Name="AnswerEntry"
+                           IsReadOnly="True"
+                           Placeholder="0"
+                           FontSize="32"
+                           FontAttributes="Bold"
+                           TextColor="#FFAB55"
+                           PlaceholderColor="#FFAB55"
+                           BackgroundColor="Transparent"
+                           HorizontalTextAlignment="End"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Label x:Name="MessageLabel"
+                   Text=""
+                   TextColor="#FF7777"
+                   FontSize="14"
                    HorizontalTextAlignment="Center"/>
+
+            <Button Text="CLEAR"
+                    FontSize="15"
+                    FontAttributes="Bold"
+                    BackgroundColor="#34415F"
+                    TextColor="White"
+                    CornerRadius="16"
+                    HeightRequest="55"
+                    Clicked="OnClearClicked"/>
+
+            <Label Text="CALCULATOR • VERSION 1.0"
+                   TextColor="#65728D"
+                   FontSize="11"
+                   HorizontalTextAlignment="Center"/>
+
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>
